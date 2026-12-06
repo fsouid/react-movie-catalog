@@ -1,33 +1,3 @@
-@import url('https://fonts.googleapis.com/css2?family=Figtree:ital,wght@0,300..900;1,300..900&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
-
-* {
-  margin: 0;
-  padding: 0;
-  font-family: 'Figtree' ,sans-serif;
-  background-color: #182a47;
-  box-sizing: border-box;
-}
-
-html {
-  scroll-behavior: smooth;
-}
-
-.flex {
-  display: flex !important;
-}
-
-.align-center {
-  align-items: center !important;
-}
-
-.justify-between {
-  justify-content: space-between !important;
-}
-
-.flex-col {
-  flex-direction: column !important;
-}
-
 /* NAVBAR */
 
 .content-wrapper {
@@ -58,11 +28,6 @@ html {
   background-color: #fcb645;
   border-radius: 50px;
   height: 50px;
-}
-
-.fa-film {
-  background: transparent;
-  border: none;
 }
 
 .logo {
@@ -205,7 +170,6 @@ html {
   font-size: 24px;
   padding-left: 25px;
   transition: all 300ms ease;
-  cursor: not-allowed;
 }
 
 .input:hover {
@@ -232,13 +196,6 @@ html {
 #loading-btn:active {
   transform: scale(0.95);
   background-color: #182a47;
-}
-
-.fa-magnifying-glass {
-  background-color: transparent;
-  animation: fade 600ms ease-in;
-  color: #fdfdfd;
-  font-size: clamp(1rem, 1.5vw + 1rem, 2.5rem);
 }
 
 @keyframes fade {
@@ -342,10 +299,11 @@ html {
   font-size: 30px;
 }
 
-.fa-xmark {
-  color: #fcb645;
+.fa-magnifying-glass {
   background-color: transparent;
-  z-index: 1500;
+  animation: fade 600ms ease-in;
+  color: #fdfdfd;
+  font-size: clamp(1rem, 1.5vw + 1rem, 2.5rem);
 }
 
 .menu-overlay {
@@ -378,6 +336,13 @@ html {
   font-weight: 400;
   background-color: transparent;
   border: none;
+}
+
+.menu-overlay .link-main {
+  border: 4px solid #fdfdfd;
+  padding: 20px;
+  border-radius: 20px;
+  font-weight: 600;
 }
 
 /* PHONE NAV ACTIVE STATE */

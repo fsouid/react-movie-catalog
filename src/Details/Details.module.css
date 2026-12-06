@@ -1,0 +1,272 @@
+.container {
+  min-height: calc(100vh - 250px);
+  padding: calc(5.5vw + 5px);
+  display: block;
+  position: relative;
+  overflow-x: hidden;
+  color: #fdfdfd;
+}
+
+.background {
+  position: fixed;
+  opacity: 0.25;
+  inset: 0;
+  z-index: 0;
+  pointer-events: none;
+}
+
+.background img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  filter: blur(6px);
+}
+
+button {
+  border-radius: 4px;
+  background: rgb(255, 255, 255);
+  padding: 12px 18px;
+  letter-spacing: 1.8px;
+
+  @media (max-width: 768px) {
+    font-size: 12px;
+    font-weight: bold;
+  }
+}
+
+.fa-arrow-left {
+  padding-right: 4px;
+}
+
+.image-title {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  align-items: flex-end;
+  justify-content: flex-start;
+  margin: 24px auto;
+  min-height: 170px;
+  width: 100%;
+  
+
+  img {
+    max-width: 600px;
+    min-width: 200px;
+    width: 35vw;
+  }
+}
+
+.image-title h1 {
+  color: #fcb645;
+  font-size: clamp(1.8rem, 3vw + 1rem, 3.5rem);
+  align-self: center;
+  margin: 0;
+}
+
+.content {
+  position: relative;
+  z-index: 1;
+  max-width: 874px;
+}
+
+.controls {
+  display: flex;
+  align-items: center;
+  flex-flow: row nowrap;
+  margin: 24px 0;
+  min-height: 56px;
+}
+
+.player,
+.trailer {
+  font-size: 18px;
+  margin: 0 22px 0 0;
+  padding: 0 24px;
+  height: 56px;
+  border-radius: 4px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  letter-spacing: 1.8px;
+  text-align: center;
+  text-transform: uppercase;
+  background: rgb(249, 249, 249);
+  border: none;
+  color: rgb(0, 0, 0);
+  transition: all 0.3s ease;
+
+  img {
+    width: 32px;
+  }
+
+  &:hover {
+    background: rgb(198, 198, 198);
+    scale: 1.08;
+  }
+
+  &:active {
+    scale: 0.95;
+  }
+
+  @media (max-width: 768px) {
+    height: 45px;
+    padding: 0 12px;
+    font-size: 12px;
+    margin: 0 10px 0 0;
+
+    img {
+      width: 25px;
+    }
+  }
+}
+
+.trailer {
+  background: rgba(0, 0, 0, 0.3);
+  border: 1px solid rgb(249, 249, 249);
+  color: rgb(249, 249, 249);
+}
+
+.add-list,
+.group-watch {
+  margin-right: 16px;
+  height: 44px;
+  width: 44px;
+  min-width: 44px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: rgba(0, 0, 0, 0.6);
+  border-radius: 50%;
+  border: 2px solid white;
+  cursor: pointer;
+  transition: all 0.1s ease-in;
+
+  & span {
+    background-color: rgb(249, 249, 249);
+    display: inline-block;
+
+    &:first-child {
+      height: 3px;
+      width: 24px;
+      border-radius: 2px;
+      transform: translate(2px, 0px) rotate(0deg);
+    }
+
+    &:nth-child(2) {
+      height: 24px;
+      width: 3px;
+      border-radius: 2px;
+      transform: translateX(-11px) rotate(0deg);
+    }
+  }
+
+  &:hover {
+    scale: 1.08;
+  }
+
+  &:active {
+    scale: 0.95;
+  }
+}
+
+.sub-title {
+  color: rgb(249, 249, 249);
+  font-size: 22px;
+  min-height: 20px;
+  padding: 20px 0;
+
+  @media (max-width: 768px) {
+    font-size: 12px;
+  }
+}
+
+.description {
+  line-height: 1.6;
+  font-size: 20px;
+  padding: 16px 0;
+  color: rgb(249, 249, 249);
+
+  @media (max-width: 768px) {
+    font-size: 14px;
+  }
+}
+
+/* SKELETON LOADING STATE */
+
+.skeleton {
+  background: linear-gradient(90deg, #22385c 25%, #324f7d 50%, #22385c 75%);
+  background-size: 200% 100%;
+  animation: shimmer 1.5s infinite linear;
+  border-radius: 6px;
+}
+
+@keyframes shimmer {
+  0% {
+    background-position: 200% 0;
+  }
+  100% {
+    background-position: -200% 0;
+  }
+}
+
+.skeleton-back {
+  width: 80px;
+  height: 36px;
+  margin-bottom: 16px;
+}
+
+.skeleton-title {
+  width: 55%;
+  max-width: 500px;
+  height: 48px;
+}
+
+.skeleton-btn {
+  width: 135px;
+  height: 56px;
+  margin-right: 22px;
+  border-radius: 4px;
+}
+
+.skeleton-circle {
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  margin-right: 16px;
+}
+
+.skeleton-subtitle {
+  width: 45%;
+  max-width: 360px;
+  height: 20px;
+  margin-bottom: 16px;
+}
+
+.skeleton-line {
+  width: 100%;
+  height: 18px;
+  margin-bottom: 12px;
+}
+
+.skeleton-line-short {
+  width: 70%;
+  height: 18px;
+}
+
+@media (max-width: 768px) {
+  .skeleton-title {
+    width: 80%;
+    height: 36px;
+  }
+
+  .skeleton-btn {
+    width: 105px;
+    height: 45px;
+    margin-right: 10px;
+  }
+
+  .skeleton-subtitle {
+    width: 75%;
+  }
+}
